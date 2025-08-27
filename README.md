@@ -1,6 +1,6 @@
 # Nectar UI Only App
 
-![Nectar Logo](image1)
+![Nectar Logo](assets/images/logo.svg)
 
 Nectar UI Only App is a mobile user interface project inspired by the Nectar online grocery platform. This repository contains front-end UI screens for a grocery shopping experience, focusing purely on the look and feel—no backend or business logic is included. The app is ideal for learning, prototyping, or as a starter for full-stack projects.
 
